@@ -1,0 +1,5 @@
+streamlit>=1.69
+pyvis
+networkx
+requests
+dnspython
